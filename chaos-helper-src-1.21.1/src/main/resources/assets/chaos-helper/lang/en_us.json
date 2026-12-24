@@ -1,0 +1,9 @@
+{
+  "key.chaos-helper.open_gui": "Open ChaosHelper GUI",
+  "key.chaos-helper.open_autoban": "Open AutoBan",
+  "key.chaos-helper.open_actionlog": "Open Action Log",
+  "key.category.chaos-helper.main": "ChaosHelper",
+  "gui.chaos-helper.title": "ChaosHelper",
+  "gui.chaos-helper.lowfire.on": "LowFire: ON",
+  "gui.chaos-helper.lowfire.off": "LowFire: OFF"
+}

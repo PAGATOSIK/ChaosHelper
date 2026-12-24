@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "chaos-helper",
+  "version": "${version}",
+  "name": "ChaosHelper",
+  "description": "ChaosHelper client helper mod",
+  "authors": [
+    "Bl1nch",
+    "PAGATOSIK",
+    "ChaosF1IIIeP"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.chaoshelper.Client"
+    ]
+  },
+  "mixins": [
+    "chaos-helper.mixins.json"
+  ],
+  "accessWidener": "chaos-helper.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

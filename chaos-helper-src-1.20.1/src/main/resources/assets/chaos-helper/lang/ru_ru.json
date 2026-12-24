@@ -1,0 +1,9 @@
+{
+  "key.chaos-helper.open_gui": "Открыть GUI ChaosHelper",
+  "key.chaos-helper.open_autoban": "Открыть AutoBan",
+  "key.chaos-helper.open_actionlog": "Открыть Action Log",
+  "key.category.chaos-helper.main": "ChaosHelper",
+  "gui.chaos-helper.title": "ChaosHelper",
+  "gui.chaos-helper.lowfire.on": "LowFire: ВКЛ",
+  "gui.chaos-helper.lowfire.off": "LowFire: ВЫКЛ"
+}

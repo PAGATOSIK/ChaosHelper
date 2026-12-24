@@ -1,0 +1,17 @@
+# build artifacts
+**/build/
+**/.gradle/
+**/run/
+**/out/
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# local archives / binaries
+Архив.zip
+dist/

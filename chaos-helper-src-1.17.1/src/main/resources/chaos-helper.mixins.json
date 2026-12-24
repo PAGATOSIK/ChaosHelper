@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.chaoshelper.mixin",
+  "compatibilityLevel": "JAVA_16",
+  "client": [
+    "client.MinecraftClientMixin",
+    "client.ClientPlayNetworkHandlerMixin",
+    "screen.ChatHudMixin",
+    "screen.ChatScreenMixin",
+    "screen.ChatInputSuggestorMixin",
+    "render.PlayerListHudMixin",
+    "render.EntityRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "refmap": "chaos-helper.refmap.json"
+}
