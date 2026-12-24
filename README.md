@@ -50,7 +50,7 @@ Ready jars are in `release-1.2.3-RC/`.
 
 - @NecrowexDie
 - @strawberryok5
-- @net1x1377
+- @net1x1337
 - @NyabiEXT
 - @devin
 - @codex
